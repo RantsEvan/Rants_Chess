@@ -1,0 +1,12 @@
+{
+  "name": "rants-chess",
+  "private": true,
+  "workspaces": [
+    "engine",
+    "web",
+    "server"
+  ],
+  "dependencies": {
+    "react-router-dom": "^7.18.2"
+  }
+}

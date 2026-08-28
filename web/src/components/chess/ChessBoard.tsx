@@ -2,7 +2,7 @@ const BOARD_SIZE = 8
 
 function ChessBoard() {
   return (
-    <div className="grid w-full max-w-[640px] grid-cols-8">
+    <div className="grid w-full max-w-[900px] grid-cols-8">
       {Array.from({ length: BOARD_SIZE * BOARD_SIZE }).map((_, index) => {
         const row = Math.floor(index / BOARD_SIZE)
         const column = index % BOARD_SIZE
